@@ -1,0 +1,11 @@
+/* src/styles/placeholders.css */
+.placeholder {
+  @apply bg-gray-800 flex items-center justify-center text-gray-500;
+  min-height: 100%;
+  min-width: 100%;
+}
+
+.placeholder-text {
+  @apply text-xs text-center p-2;
+  word-break: break-word;
+}
